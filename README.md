@@ -1,37 +1,30 @@
 ## Franck Reisner
 
-Recording engineer in Tallinn, Estonia, running [Studio 89](https://studio89.ee) — and acting
-as product owner for the software the studio needs.
+Founder of [Studio89](https://studio89.ee) (Estonia's first Dolby Atmos-approved music studio) in Tallinn. I turn real operational and technical problems into working software, data tools, and clear decisions.
 
-I define the problem, the users, the scope and the release gates, make the trade-offs, and
-direct the implementation (largely with AI engineering agents). These repositories are meant
-to show that work: not only the code, but the decisions behind it — including the decision
-*not* to ship something yet.
+Most of my work sits between people who know what is broken and the technical systems or engineers needed to fix it: I define the problem, scope and release gates, make the trade-offs, and direct the implementation (often with AI coding agents). These repositories show both the working tools and the decisions behind them, including what was deliberately left unbuilt.
 
-### Portfolio
+### Public Repositories
 
 | Project | What it is | Status |
 |---|---|---|
-| [**mp32-control**](https://github.com/ShankZappa/mp32-control) | Cross-platform control panel for the Antelope MP32 microphone preamplifier | Released, MIT |
-| [**daw-project-cleaner**](https://github.com/ShankZappa/daw-project-cleaner) | Safety-first audit and cleanup of Cubase/Nuendo project archives | In progress — final cleanup steps deliberately locked |
-| [**maestro**](https://github.com/ShankZappa/maestro) | Personal AI partner that runs several AI models as one team, with RFC-driven decisions and a safety guard | Working prototype |
-| [**riigikogu-indeksid**](https://github.com/ShankZappa/riigikogu-indeksid) | Indicators of how the Estonian parliament works, from open data | Working prototype, not published |
-| [**nuendo-project-builder**](https://github.com/ShankZappa/nuendo-project-builder) | Product specification for preparing film sound sessions for Nuendo | Concept only — depends on DAW Project Cleaner |
+| [**mp32-control**](https://github.com/ShankZappa/mp32-control) | Cross-platform control panel for legacy Antelope MP32 audio hardware (macOS, Windows, iOS) | Open source, MIT |
+| [**riigikogu-indeksid**](https://github.com/ShankZappa/riigikogu-indeksid) | Indicators of how the Estonian parliament works, computed from the Riigikogu open data API (299 months, 21,227 votes) | Working prototype |
+| [**daw-project-cleaner**](https://github.com/ShankZappa/daw-project-cleaner) | Safety-first audit and recoverable cleanup of Cubase/Nuendo project archives | In progress (final cleanup steps deliberately locked) |
+| [**nuendo-project-builder**](https://github.com/ShankZappa/nuendo-project-builder) | Product specification and decision log for preparing film sound sessions for Nuendo | Concept & spec |
 
-Each README opens with a **Product owner notes** section: the problem, the key decisions and
-why they were made, and what comes next.
+Each README opens with **Product owner notes**: the problem, key decisions and why they were made, and what comes next.
+
+### Other Systems in Daily Use (Private)
+
+- **lkkk.ee & virgopood.ee** — custom WordPress site, automated single-source student intake (with legacy record migration and PIN-protected personal data), and a 234-product WooCommerce store with Montonio payments and CDN media delivery.
+- **Nuendo Projektihaldur (v2.2.7)** — standalone macOS app for byte-exact in-place binary migration of legacy Steinberg `.npr`/`.cpr` projects and bidirectional XML/binary Expression Map conversion (sanitized open-source release planned).
+- **Private operations & invoicing dashboard** — zero-token Python automation for calendar/room conflict detection, ISO 20022 (`camt.053`) XML bank reconciliation, PDF invoice parsing, and reporting.
 
 ### MP32 Control
 
-[**mp32-control**](https://github.com/ShankZappa/mp32-control) is a free, open-source control
-panel for the Antelope Audio MP32 microphone preamplifier.
+[**mp32-control**](https://github.com/ShankZappa/mp32-control) is an independent, MIT-licensed control panel for compatible Antelope Audio MP32 microphone preamplifiers (whose vendor control software froze in 2016). It runs natively on macOS and Windows and serves a mobile web UI over the local network, with multi-client sync, automatic host failover, and 162 automated checks. Not affiliated with Antelope Audio.
 
-It runs natively on macOS and Windows and serves the same interface to phones and tablets on
-the studio network, so gain can be set standing at the microphone rather than back at the
-desk. Several computers can control the unit at the same time, with channel names, colours,
-groups, stereo links and shared notes syncing between them.
+---
 
-MIT licensed. Not affiliated with, sponsored by, or endorsed by Antelope Audio.
-
-Bug reports and hardware findings are welcome — particularly from anyone running more than
-one unit, or a different preamp from the same family, neither of which I can test here.
+[LinkedIn](https://www.linkedin.com/in/franckreisner/) | [Studio89](https://studio89.ee)
